@@ -20,7 +20,6 @@ Este proyecto tiene como objetivo crear una solución digital para un centro cul
 2. [Requerimientos](requerimientos)
 3. [Modelado del Sistema](modelado-del-sistema)
 4. [Diseño de la Solución](diseno-de-la-solucion)
-5. [Escenarios de Calidad y Criterios de Aceptación](escenarios-y-criterios)
-6. [User Story Map](user-story-map)
-7. [Conclusiones y Aprendizajes](conclusiones)
+5. [Diseño de Modelado](diseno-de-modelado)
+6. [Conclusiones y Aprendizajes](conclusiones)
 
