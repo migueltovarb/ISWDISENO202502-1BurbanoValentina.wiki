@@ -1,3 +1,5 @@
+# Diseño de la Solución
+
 ## 🏗️ Arquitectura
 
 La aplicación sigue una arquitectura por capas en el backend con un frontend React desacoplado:
@@ -8,7 +10,7 @@ La aplicación sigue una arquitectura por capas en el backend con un frontend Re
 
 - **Persistencia:** los DAOs gestionan la lectura y escritura de datos, usando SQLite o MongoDB Atlas según la configuración.
 
-🧩 Patrones de Diseño
+## 🧩 Patrones de Diseño
 
 **DAO / Repository:** cada DAO abstrae el acceso a datos (UserDao, EventDao, etc.) y mapea entre objetos Java y filas/documentos.
 
@@ -20,7 +22,7 @@ La aplicación sigue una arquitectura por capas en el backend con un frontend Re
 
 **Template / Transaction Script:** los servicios controlan transacciones JDBC o flujos equivalentes en Mongo.
 
-⚙️ Componentes Principales
+## ⚙️ Componentes Principales
 
 **EventService / EventDao:** alta, baja, edición de eventos y activación de cupos.
 
@@ -32,7 +34,7 @@ La aplicación sigue una arquitectura por capas en el backend con un frontend Re
 
 **EmailService (Strategy):** envía notificaciones; actualmente implementado con la variante de consola.
 
-🗃️ Base de Datos
+## 🗃️ Base de Datos
 
 Por defecto se usa SQLite (data/events.db), con soporte opcional para MongoDB :
 
