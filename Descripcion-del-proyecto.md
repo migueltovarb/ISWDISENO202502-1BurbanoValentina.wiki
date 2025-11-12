@@ -25,10 +25,5 @@ El sistema incluye módulos de:
 - **Backend:** Java / Spring Boot
 - **Frontend:** HTML, CSS, JavaScript 
 - **Base de Datos:** SQlite: Respaldo, MongoAtlas: Base de datos principal
-- **Patrones de diseño:** 
-> 1. Layer: Cordina con DAO y gestiona transacciones 
-> 2. Strategy: Permite cambiar los providers de correo sin tocar la lógica de negocio
-> 3. Template: Permite las transacciones de la rama de Mongo
-> 4. Utility: Aislando lógica de seguridad 
-> 5. Flyweight: Mapear la base de datos para preservan estructuras ligeras reutilizables 
-> 6. Command: Mapear rutas y condenados Http
+- **Patrones de diseño:** Singleton, Factory, DAOs
+
