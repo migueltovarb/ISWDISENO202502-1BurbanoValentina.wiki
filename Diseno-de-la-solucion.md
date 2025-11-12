@@ -1,4 +1,4 @@
-##🏗️ Arquitectura
+## 🏗️ Arquitectura
 
 La aplicación sigue una arquitectura por capas en el backend con un frontend React desacoplado:
 
