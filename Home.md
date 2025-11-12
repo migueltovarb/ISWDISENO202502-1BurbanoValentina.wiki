@@ -9,15 +9,11 @@ Este proyecto tiene como objetivo crear una solución digital para un centro cul
 - Generar reportes de asistencia.
 - Permitir la descarga de certificados de participación.
 
----
-
 ## 🧑‍💻 Equipo de desarrollo
 - **Nombre del estudiante:** Valentina Burbano
 - **Código / Grupo:** ISWDISENO202502-1
 - **Profesor:** Miguel Tovar
 - **Materia:** Ingeniería de Software
-
----
 
 ## 📚 Contenido de la wiki
 1. [Descripción del Proyecto](descripcion-del-proyecto)
