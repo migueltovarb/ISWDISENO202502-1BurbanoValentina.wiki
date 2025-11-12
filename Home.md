@@ -12,7 +12,7 @@ Este proyecto tiene como objetivo crear una solución digital para un centro cul
 ---
 
 ## 🧑‍💻 Equipo de desarrollo
-- **Nombre del estudiante:** [Tu nombre]
+- **Nombre del estudiante:** Valentina Burbano
 - **Código / Grupo:** ISWDISENO202502-1
 - **Profesor:** Miguel Tovar
 - **Materia:** Ingeniería de Software
