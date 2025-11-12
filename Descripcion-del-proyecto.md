@@ -24,5 +24,5 @@ El sistema incluye módulos de:
 ## 🔧 Tecnologías a Utilizar
 - **Backend:** Java / Spring Boot
 - **Frontend:** HTML, CSS, JavaScript 
-- **Base de Datos:** MySQL, MongoAtlas
+- **Base de Datos:** SQlite: Respaldo, MongoAtlas: Base de datos principal
 - **Patrones de diseño:** Factory Method, Facade, Singleton, ODAS
