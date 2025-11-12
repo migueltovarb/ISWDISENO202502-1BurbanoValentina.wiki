@@ -32,7 +32,12 @@
 5. **Escalabilidad:** Múltiples eventos concurrentes con 5k asistentes cada uno; Pagos y Notificaciones escalan horizontalmente con colas.
 6. **Observabilidad:** Un error de generación de certificado se rastrea de Frontend, API Gateway, Certificados en < 5 min.
 
+## 📋 Requerimientos Presentes en la Plataforma
+1. **RF-1 – Gestión de usuarios:** registro de nuevos usuarios con nombre, correo electrónico y contraseña; inicio de sesión mediante validación de credenciales; recuperación y cambio de contraseña a través de enlace enviado por correo electrónico.
+2. **RF-02 – Gestión de eventos:** crear/editar/activar/desactivar eventos con título, descripción, categorías, aforo, fecha y lugar (presencial/virtual, enlace, sala, etc.).
+3. **RF-03-Gestión de asistentes:** alta de asistentes con nombre, documento, email, teléfono; actualización de perfil y preferencias de comunicación.
+4. **RF-04 – Inscripciones:** inscripción a eventos (gratuitos o de pago), cupos, lista de espera automática, códigos de invitación.
+
 ## 🧾 Criterios de Aceptación
 - si el pago es autorizado, se marca la inscripción como pagada y se envía comprobante; si es rechazado, se notifica y mantiene pendiente con reintento.
 - solo asistentes con estado asistieron true obtienen certificado; el PDF incluye nombre, evento, horas y código de verificación.
-
