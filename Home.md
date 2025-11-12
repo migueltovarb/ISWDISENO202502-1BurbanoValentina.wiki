@@ -11,15 +11,7 @@ Este proyecto tiene como objetivo crear una solución digital para un centro cul
 
 ## 🧑‍💻 Equipo de desarrollo
 - **Nombre del estudiante:** Valentina Burbano
-- **Código / Grupo:** ISWDISENO202502-1
+- **Código / Grupo:** CuartoB-ISWDISENO202502-1
 - **Profesor:** Miguel Tovar
 - **Materia:** Ingeniería de Software
-
-## 📚 Contenido de la wiki
-1. [Descripción del Proyecto](descripcion-del-proyecto)
-2. [Requerimientos](requerimientos)
-3. [Modelado del Sistema](modelado-del-sistema)
-4. [Diseño de la Solución](diseno-de-la-solucion)
-5. [Diseño de Modelado](diseno-de-modelado)
-6. [Conclusiones y Aprendizajes](conclusiones)
 
