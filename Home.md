@@ -14,9 +14,9 @@ Este proyecto tiene como objetivo crear una solución digital para un centro cul
 - **Código / Grupo:** CuartoB-ISWDISENO202502-1
 - **Profesor:** Miguel Tovar
 - **Materia:** Ingeniería de Software
+
 # Descripción del Proyecto
 
-## 🧠 Contexto
 El centro cultural requiere una plataforma para gestionar sus eventos de manera integral. Actualmente, los registros se hacen manualmente, dificultando la organización y seguimiento de los asistentes.
 
 ## 🎯 Objetivo General
